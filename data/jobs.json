@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-04T05:51:51+09:00",
+ "updated": "2026-12-04T11:45:06+09:00",
  "items": [
+  {
+   "id": "fc01567f2d72",
+   "title": "문과대학 인문학연구원 행정조교 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142631&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-04"
+  },
   {
    "id": "b5c7e3989770",
    "title": "디지털교육혁신원 교육혁신팀 자체계약직원(PD 및 디자이너) 채용 공고 (3차)",
@@ -99,6 +106,29 @@
    "dueText": "~12/18 마감 추정"
   },
   {
+   "id": "800c2c8d8d3c",
+   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142082&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-04",
+   "due": "2026-12-23",
+   "dueText": "~12.23 마감 추정"
+  },
+  {
+   "id": "2fa450c1d6b0",
+   "title": "[모집] 바이노럴 사운드 실험 참여자 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=137103&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-04"
+  },
+  {
+   "id": "b1b8c8117257",
+   "title": "[교수학습혁신센터] 2026학년도 겨울방학 “성균공부방 : Share via AI” 17기 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142181&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-04"
+  },
+  {
    "id": "3e75345e6bb9",
    "title": "성균관대학교(자연과학캠퍼스) 피지컬AI사업단 행정직원 채용공고",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142615&article.offset=0&articleLimit=10",
@@ -138,15 +168,6 @@
    "posted": "2026-12-03"
   },
   {
-   "id": "800c2c8d8d3c",
-   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142082&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-03",
-   "due": "2026-12-23",
-   "dueText": "~12.23 마감 추정"
-  },
-  {
    "id": "0af879109cf2",
    "title": "성균관대학교 전자전기공학부 자체계약직원 채용(~ 2026.12.10.(목) 14시 까지)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=140837&article.offset=0&articleLimit=10",
@@ -161,18 +182,11 @@
    "posted": "2026-12-03"
   },
   {
-   "id": "3925d21d2df2",
-   "title": "2027. 천천청소년청년센터 자치기구 및 동아리 모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142587&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-03"
-  },
-  {
-   "id": "29fe48c7d42a",
-   "title": "2027. 수원시청소년청년재단 '홍보 기자단' 모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142586&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-03"
+   "id": "12d8583b1698",
+   "title": "문과대학 인문학연구원 행정조교 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142631&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-04"
   },
   {
    "id": "2df03ddb71f9",
