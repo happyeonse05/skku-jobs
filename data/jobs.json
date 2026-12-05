@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-04T19:30:51+09:00",
+ "updated": "2026-12-05T11:46:08+09:00",
  "items": [
+  {
+   "id": "b72b24b3933a",
+   "title": "[인사캠] 경영관 체력증진센터 근로학생 모집(~12/9)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142651&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-04",
+   "due": "2026-12-09",
+   "dueText": "~12/9 마감 추정"
+  },
   {
    "id": "b2f7e29549bc",
    "title": "자연과학캠퍼스 통학 셔틀버스 시범운행 안내 (10/19~12/18)",
@@ -11,6 +20,13 @@
    "dueText": "~12/18 마감 추정"
   },
   {
+   "id": "0ed64a49addc",
+   "title": "[입학처] 2027학년도 수험생 대상 정시 전화상담 단기근로 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142637&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-04"
+  },
+  {
    "id": "924d2e07dbb4",
    "title": "[재공지] 사회과학/예술대학행정실 행정조교 모집[~12. 7.(월) 16:00까지]",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142313&article.offset=0&articleLimit=10",
@@ -18,13 +34,6 @@
    "posted": "2026-12-04",
    "due": "2026-12-07",
    "dueText": "~12. 7 마감 추정"
-  },
-  {
-   "id": "0ed64a49addc",
-   "title": "[입학처] 2027학년도 수험생 대상 정시 전화상담 단기근로 모집",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142637&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-04"
   },
   {
    "id": "5bc6a764e356",
@@ -85,6 +94,15 @@
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142489&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
    "posted": "2026-12-04"
+  },
+  {
+   "id": "09f435362b67",
+   "title": "[인사캠] 경영관 체력증진센터 근로학생 모집(~12/9)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142651&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-04",
+   "due": "2026-12-09",
+   "dueText": "~12/9 마감 추정"
   },
   {
    "id": "5a2fd13ca06a",
