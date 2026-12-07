@@ -1,14 +1,21 @@
 {
- "updated": "2026-12-06T18:44:08+09:00",
+ "updated": "2026-12-07T11:15:45+09:00",
  "items": [
   {
+   "id": "8b19c5d6f79f",
+   "title": "대기업 채용 설명 시간이 추가되어 「2026 학생 성과 공유회」접수를 3일 연장 합니다.",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142657&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-07"
+  },
+  {
    "id": "b72b24b3933a",
-   "title": "[인사캠] 경영관 체력증진센터 근로학생 모집(~12/9)",
+   "title": "(채용 인원 추가) [인사캠] 체력증진센터 근로학생 모집(~12/10)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142651&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
-   "posted": "2026-12-04",
-   "due": "2026-12-09",
-   "dueText": "~12/9 마감 추정"
+   "posted": "2026-12-07",
+   "due": "2026-12-10",
+   "dueText": "~12/10 마감 추정"
   },
   {
    "id": "b2f7e29549bc",
@@ -24,7 +31,21 @@
    "title": "[입학처] 2027학년도 수험생 대상 정시 전화상담 단기근로 모집",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142637&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
-   "posted": "2026-12-04"
+   "posted": "2026-12-07"
+  },
+  {
+   "id": "37b0fd61c1dd",
+   "title": "[입학처] 2027학년도 수시모집 단기근로(아르바이트) 모집(2026. 12. 15.(화) 까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142664&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-15"
+  },
+  {
+   "id": "81556c0ededf",
+   "title": "통증 예측과 뇌 반응 연구 참여자 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142659&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-07"
   },
   {
    "id": "924d2e07dbb4",
@@ -82,27 +103,20 @@
    "posted": "2026-12-02"
   },
   {
-   "id": "a10fdc3049e2",
-   "title": "구종민 교수님 연구실 행정 직원 채용 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142519&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-04"
-  },
-  {
-   "id": "13e5c8f3928b",
-   "title": "공과대학(산업공학과) 박사 후 연구원(연구원) 채용 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142489&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-04"
+   "id": "2f2484c80c68",
+   "title": "대기업 채용 설명 시간이 추가되어 「2026 학생 성과 공유회」접수를 3일 연장 합니다.",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142657&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-07"
   },
   {
    "id": "09f435362b67",
-   "title": "[인사캠] 경영관 체력증진센터 근로학생 모집(~12/9)",
+   "title": "(채용 인원 추가) [인사캠] 체력증진센터 근로학생 모집(~12/10)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142651&article.offset=0&articleLimit=10",
    "writer": "장학",
-   "posted": "2026-12-04",
-   "due": "2026-12-09",
-   "dueText": "~12/9 마감 추정"
+   "posted": "2026-12-07",
+   "due": "2026-12-10",
+   "dueText": "~12/10 마감 추정"
   },
   {
    "id": "5a2fd13ca06a",
@@ -114,20 +128,27 @@
    "dueText": "~12/18 마감 추정"
   },
   {
+   "id": "b3df8b169c6a",
+   "title": "2027년도 운해장학재단 제14기 장학생 선발 안내(~12.14(월) 09:00까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142523&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-07",
+   "due": "2026-12-14",
+   "dueText": "~12.14 마감 추정"
+  },
+  {
+   "id": "319abaa739f0",
+   "title": "2027년 제18기 OK배정장학생 선발 안내(학부, 대학원생)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142662&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-07"
+  },
+  {
    "id": "020ba7f7038b",
    "title": "2026년 하반기 서울사회복지공동모금회 바로바로론 사랑나눔장학생 모집 안내",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142643&article.offset=0&articleLimit=10",
    "writer": "장학",
    "posted": "2026-12-04"
-  },
-  {
-   "id": "b3df8b169c6a",
-   "title": "2027년도 운해장학재단 제14기 장학생 선발 안내(~12.14(월) 09:00까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142523&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-04",
-   "due": "2026-12-14",
-   "dueText": "~12.14 마감 추정"
   },
   {
    "id": "c0facd39398c",
@@ -183,13 +204,6 @@
    "posted": "2026-12-01",
    "due": "2027-01-07",
    "dueText": "~1/7 마감 추정"
-  },
-  {
-   "id": "80e805447292",
-   "title": "2026학년도 2학기 3차 연구우수장학생 선발 결과 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142492&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-01"
   }
  ]
 }
