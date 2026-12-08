@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-07T19:51:07+09:00",
+ "updated": "2026-12-08T15:58:57+09:00",
  "items": [
+  {
+   "id": "15b81459f782",
+   "title": "차세대 AI 반도체 기술동향 세미나 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142705&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-08"
+  },
   {
    "id": "a75ca09bc7f3",
    "title": "소셜이노베이션융합전공 BK21 교육연구단 박사후연구원 채용(사회학일반분야, 12월11일(금) 13시)",
@@ -41,6 +48,40 @@
    "dueText": "~12/18 마감 추정"
   },
   {
+   "id": "a1a92fc9543a",
+   "title": "[성균관대 창업지원단] 2027년 종로청년창업센터 입주경진대회 공고 (2026. 12. 22.(화) 16:00까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142702&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-22"
+  },
+  {
+   "id": "862e06859d38",
+   "title": "총괄지원팀 근로장학생 모집 (~12/13(일))",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142699&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-08",
+   "due": "2026-12-13",
+   "dueText": "~12/13 마감 추정"
+  },
+  {
+   "id": "800c2c8d8d3c",
+   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142082&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-08",
+   "due": "2026-12-23",
+   "dueText": "~12.23 마감 추정"
+  },
+  {
+   "id": "e1e0ea0a0f2b",
+   "title": "SKK GSB행정실 행정조교 모집[~12. 14.(월)까지]",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142673&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-08",
+   "due": "2026-12-14",
+   "dueText": "~12. 14 마감 추정"
+  },
+  {
    "id": "8a12c56a07b7",
    "title": "[제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142684&article.offset=0&articleLimit=10",
@@ -78,24 +119,6 @@
    "posted": "2026-12-07"
   },
   {
-   "id": "800c2c8d8d3c",
-   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142082&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-07",
-   "due": "2026-12-23",
-   "dueText": "~12.23 마감 추정"
-  },
-  {
-   "id": "e1e0ea0a0f2b",
-   "title": "SKK GSB행정실 행정조교 모집[~12. 14.(월)까지]",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142673&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-07",
-   "due": "2026-12-14",
-   "dueText": "~12. 14 마감 추정"
-  },
-  {
    "id": "0ed64a49addc",
    "title": "[입학처] 2027학년도 수험생 대상 정시 전화상담 단기근로 모집",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142637&article.offset=0&articleLimit=10",
@@ -103,20 +126,11 @@
    "posted": "2026-12-07"
   },
   {
-   "id": "37b0fd61c1dd",
-   "title": "[입학처] 2027학년도 수시모집 단기근로(아르바이트) 모집(2026. 12. 15.(화) 까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142664&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-15"
-  },
-  {
-   "id": "924d2e07dbb4",
-   "title": "[재공지] 사회과학/예술대학행정실 행정조교 모집[~12. 7.(월) 16:00까지]",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142313&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-04",
-   "due": "2026-12-07",
-   "dueText": "~12. 7 마감 추정"
+   "id": "f2bcb57db579",
+   "title": "차세대 AI 반도체 기술동향 세미나 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142705&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-08"
   },
   {
    "id": "dd35864deff4",
@@ -156,6 +170,15 @@
    "posted": "2026-11-09",
    "due": "2026-12-18",
    "dueText": "~12/18 마감 추정"
+  },
+  {
+   "id": "4410dfb24e6a",
+   "title": "2027년도 (재)인산장학문화재단 신규 장학생 선발 안내(~12.17(목) 09:00까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142703&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-08",
+   "due": "2026-12-17",
+   "dueText": "~12.17 마감 추정"
   },
   {
    "id": "b3df8b169c6a",
@@ -223,13 +246,6 @@
    "id": "2fcd6dc7040e",
    "title": "2027년도 엔젤루트장학회 일본 어학연수 장학생 모집 안내",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142574&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-02"
-  },
-  {
-   "id": "71340995592b",
-   "title": "2027년 중국정부초청 장학생 어학연수과정 선발 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142550&article.offset=0&articleLimit=10",
    "writer": "장학",
    "posted": "2026-12-02"
   }
