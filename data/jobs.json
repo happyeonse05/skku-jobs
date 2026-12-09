@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:41:08+09:00",
+ "updated": "2026-12-09T14:19:36+09:00",
  "items": [
   {
    "id": "15b81459f782",
@@ -33,10 +33,17 @@
   },
   {
    "id": "3e75345e6bb9",
-   "title": "성균관대학교(자연과학캠퍼스) 피지컬AI사업단 행정직원 채용공고",
+   "title": "성균관대학교 피지컬AI사업단 행정직원 채용공고",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142615&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
-   "posted": "2026-12-07"
+   "posted": "2026-12-09"
+  },
+  {
+   "id": "b3a1151e3733",
+   "title": "[인권센터] 2026 외국인 유학생 인권 실태조사(2026 Human Rights Survey for International Students)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142483&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-09"
   },
   {
    "id": "b2f7e29549bc",
@@ -46,6 +53,42 @@
    "posted": "2026-11-09",
    "due": "2026-12-18",
    "dueText": "~12/18 마감 추정"
+  },
+  {
+   "id": "53f412f63c48",
+   "title": "[2027학년도 편입학 단기근로(아르바이트) 모집] (~12/16 (수)까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142715&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-09",
+   "due": "2026-12-16",
+   "dueText": "~12/16 마감 추정"
+  },
+  {
+   "id": "7114657d6f1b",
+   "title": "[바이오융합연계전공] 복수전공 학생 모집 (2026.12.21.(월) ~ 12.29.(화))",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142727&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-21",
+   "due": "2026-12-29",
+   "dueText": "~ 12.29 마감 추정"
+  },
+  {
+   "id": "800c2c8d8d3c",
+   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142082&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-09",
+   "due": "2026-12-23",
+   "dueText": "~12.23 마감 추정"
+  },
+  {
+   "id": "e1e0ea0a0f2b",
+   "title": "SKK GSB행정실 행정조교 모집[~12. 14.(월)까지]",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142673&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-09",
+   "due": "2026-12-14",
+   "dueText": "~12. 14 마감 추정"
   },
   {
    "id": "862e06859d38",
@@ -73,24 +116,6 @@
    "posted": "2026-12-22"
   },
   {
-   "id": "800c2c8d8d3c",
-   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142082&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-08",
-   "due": "2026-12-23",
-   "dueText": "~12.23 마감 추정"
-  },
-  {
-   "id": "e1e0ea0a0f2b",
-   "title": "SKK GSB행정실 행정조교 모집[~12. 14.(월)까지]",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142673&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-08",
-   "due": "2026-12-14",
-   "dueText": "~12. 14 마감 추정"
-  },
-  {
    "id": "8a12c56a07b7",
    "title": "[제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142684&article.offset=0&articleLimit=10",
@@ -110,20 +135,6 @@
    "id": "fdecaa763b29",
    "title": "[실험 참가자 모집] AI 챗봇·검색엔진을 활용한 상품 비교 실험 참가자 모집 (약 1시간, 최대 14,000원)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=141741&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-07"
-  },
-  {
-   "id": "b1b8c8117257",
-   "title": "[교수학습혁신센터] 2026학년도 겨울방학 “성균공부방 : Share via AI” 17기 모집",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142181&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-07"
-  },
-  {
-   "id": "72c6d09240f6",
-   "title": "서울대학교 법학전문대학원 공익법률센터 2027 공익·인권 모의 재판 경연대회 홍보",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142676&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
    "posted": "2026-12-07"
   },
@@ -159,10 +170,17 @@
   },
   {
    "id": "06e180d44679",
-   "title": "성균관대학교(자연과학캠퍼스) 피지컬AI사업단 행정직원 채용공고",
+   "title": "성균관대학교 피지컬AI사업단 행정직원 채용공고",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142615&article.offset=0&articleLimit=10",
    "writer": "장학",
-   "posted": "2026-12-07"
+   "posted": "2026-12-09"
+  },
+  {
+   "id": "baf31c30c7c5",
+   "title": "[인권센터] 2026 외국인 유학생 인권 실태조사(2026 Human Rights Survey for International Students)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142483&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-09"
   },
   {
    "id": "5a2fd13ca06a",
