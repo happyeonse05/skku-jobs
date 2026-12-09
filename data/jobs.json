@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-09T14:19:36+09:00",
+ "updated": "2026-12-09T23:02:04+09:00",
  "items": [
+  {
+   "id": "1b03e44e7699",
+   "title": "문화예술미디어융합원 촉탁직원(연구원) 채용 공고",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142748&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-09"
+  },
   {
    "id": "15b81459f782",
    "title": "차세대 AI 반도체 기술동향 세미나 안내",
@@ -53,6 +60,20 @@
    "posted": "2026-11-09",
    "due": "2026-12-18",
    "dueText": "~12/18 마감 추정"
+  },
+  {
+   "id": "fe870c902d1c",
+   "title": "[채용공고] 성균관대학교 배터리학과 학사·행정 담당 직원 모집 (기간제 계약직)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142746&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-09"
+  },
+  {
+   "id": "b1b8c8117257",
+   "title": "[교수학습혁신센터] 2026학년도 겨울방학 “성균공부방 : Share via AI” 17기 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142181&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-09"
   },
   {
    "id": "53f412f63c48",
@@ -125,18 +146,11 @@
    "dueText": "~12/14 마감 추정"
   },
   {
-   "id": "161015e15d00",
-   "title": "[채용/모집] 성균융합원 바이오메디컬공학 디비젼 행정직원 모집",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142680&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-07"
-  },
-  {
-   "id": "fdecaa763b29",
-   "title": "[실험 참가자 모집] AI 챗봇·검색엔진을 활용한 상품 비교 실험 참가자 모집 (약 1시간, 최대 14,000원)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=141741&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-07"
+   "id": "26dfa9415bc0",
+   "title": "문화예술미디어융합원 촉탁직원(연구원) 채용 공고",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142748&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-09"
   },
   {
    "id": "f2bcb57db579",
