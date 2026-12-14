@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-14T00:20:22+09:00",
+ "updated": "2026-12-14T18:21:34+09:00",
  "items": [
+  {
+   "id": "5650348541ac",
+   "title": "[AICOSS] A·I·B 컨소시엄 2026 동계 자격증 취득 비교과 프로그램 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142853&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "398a1ba9db56",
+   "title": "[인공지능혁신융합대학사업단] AICOSS 자율주행 경진대회 참가자 모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142852&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "6afb29c912a9",
+   "title": "Medical AI Research Scientist 모집 (SOC Laboratory · Samsung Medical Center)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142845&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "b1313b0cc338",
+   "title": "[김종웅 교수님 반도체&양자 패키징 연구실(SQPL)] 행정직원 채용 공고 (~12/18(금), 16:00)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142840&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14",
+   "due": "2026-12-18",
+   "dueText": "~12/18 마감 추정"
+  },
   {
    "id": "39713fec6d50",
    "title": "[2027년 2월 졸업예정자 대상] 3품 추가 제출 기간 안내",
@@ -22,7 +52,21 @@
    "title": "차세대 AI 반도체 기술동향 세미나 안내",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142705&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
-   "posted": "2026-12-11"
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "b5c7e3989770",
+   "title": "디지털교육혁신원 교육혁신팀 자체계약직원(PD 및 디자이너) 채용 공고 (3차)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142612&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "b3a1151e3733",
+   "title": "[인권센터] 2026 외국인 유학생 인권 실태조사(2026 Human Rights Survey for International Students)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142483&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14"
   },
   {
    "id": "b2f7e29549bc",
@@ -34,6 +78,47 @@
    "dueText": "~12/18 마감 추정"
   },
   {
+   "id": "800c2c8d8d3c",
+   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142082&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14",
+   "due": "2026-12-23",
+   "dueText": "~12.23 마감 추정"
+  },
+  {
+   "id": "53f412f63c48",
+   "title": "[2027학년도 편입학 단기근로(아르바이트) 모집] (~12/16 (수)까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142715&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14",
+   "due": "2026-12-16",
+   "dueText": "~12/16 마감 추정"
+  },
+  {
+   "id": "5d09a6eec270",
+   "title": "[교수학습혁신센터] 대학원생 대상 통계분석 도구 활용(jamovi) 워크숍 참여학생 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142863&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "f7ad5bf8334a",
+   "title": "[인사캠] 2027년 1월 체력증진센터(경영관, 600주년기념관) 회원모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142828&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "8a12c56a07b7",
+   "title": "[제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142684&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14",
+   "due": "2026-12-14",
+   "dueText": "~12/14 마감 추정"
+  },
+  {
    "id": "a22418bd672b",
    "title": "2027 충청 유니버시아드대회 대학생 루미 자원봉사자 모집 안내(~12.31.)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142806&article.offset=0&articleLimit=10",
@@ -41,15 +126,6 @@
    "posted": "2026-12-11",
    "due": "2026-12-31",
    "dueText": "~12.31 마감 추정"
-  },
-  {
-   "id": "800c2c8d8d3c",
-   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142082&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-11",
-   "due": "2026-12-23",
-   "dueText": "~12.23 마감 추정"
   },
   {
    "id": "862e06859d38",
@@ -82,36 +158,34 @@
    "posted": "2026-12-11"
   },
   {
-   "id": "e1e0ea0a0f2b",
-   "title": "SKK GSB행정실 행정조교 모집[~12. 14.(월)까지]",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142673&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-11",
-   "due": "2026-12-14",
-   "dueText": "~12. 14 마감 추정"
+   "id": "453692b2c809",
+   "title": "[AICOSS] A·I·B 컨소시엄 2026 동계 자격증 취득 비교과 프로그램 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142853&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14"
   },
   {
-   "id": "53f412f63c48",
-   "title": "[2027학년도 편입학 단기근로(아르바이트) 모집] (~12/16 (수)까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142715&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-10",
-   "due": "2026-12-16",
-   "dueText": "~12/16 마감 추정"
+   "id": "7224931cf0b8",
+   "title": "[인공지능혁신융합대학사업단] AICOSS 자율주행 경진대회 참가자 모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142852&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14"
   },
   {
-   "id": "1cc318e781df",
-   "title": "성균관대학교 심리학과 4단계 BK21 교육연구팀 신진연구인력(박사후연구원, 연구교수) 채용공고",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142759&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-10"
+   "id": "0b4e4d1218a1",
+   "title": "Medical AI Research Scientist 모집 (SOC Laboratory · Samsung Medical Center)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142845&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14"
   },
   {
-   "id": "1b03e44e7699",
-   "title": "문화예술미디어융합원 촉탁직원(연구원) 채용 공고",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142748&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-10"
+   "id": "de07da4707b6",
+   "title": "[김종웅 교수님 반도체&양자 패키징 연구실(SQPL)] 행정직원 채용 공고 (~12/18(금), 16:00)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142840&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14",
+   "due": "2026-12-18",
+   "dueText": "~12/18 마감 추정"
   },
   {
    "id": "0e7c761bcb67",
@@ -134,7 +208,21 @@
    "title": "차세대 AI 반도체 기술동향 세미나 안내",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142705&article.offset=0&articleLimit=10",
    "writer": "장학",
-   "posted": "2026-12-11"
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "2df03ddb71f9",
+   "title": "디지털교육혁신원 교육혁신팀 자체계약직원(PD 및 디자이너) 채용 공고 (3차)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142612&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "baf31c30c7c5",
+   "title": "[인권센터] 2026 외국인 유학생 인권 실태조사(2026 Human Rights Survey for International Students)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142483&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14"
   },
   {
    "id": "5a2fd13ca06a",
@@ -146,20 +234,55 @@
    "dueText": "~12/18 마감 추정"
   },
   {
+   "id": "4410dfb24e6a",
+   "title": "2027년도 (재)인산장학문화재단 신규 장학생 선발 안내(~12.17(목) 09:00까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142703&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14",
+   "due": "2026-12-17",
+   "dueText": "~12.17 마감 추정"
+  },
+  {
+   "id": "79ca3dcb9d4e",
+   "title": "2027학년도 함경북도장학회 장학생 모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142841&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "2b12367c2771",
+   "title": "2027학년도 소망장학생 선발안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142839&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "3454ee0f3ada",
+   "title": "2027년도 상반기 위드다문화 장학생 모집안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142838&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "fc486bd7216d",
+   "title": "2027년 제40기 용운장학재단 용운장학생 선발 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142833&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "e436371c70a4",
+   "title": "2027학년도 더 라이트 핸즈 장학생 선발안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142829&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14"
+  },
+  {
    "id": "49ec12527083",
    "title": "2026학년도 2학기 학생성공-복지사각지대 디딤돌장학금 신청 안내",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142751&article.offset=0&articleLimit=10",
    "writer": "장학",
    "posted": "2026-12-10"
-  },
-  {
-   "id": "4410dfb24e6a",
-   "title": "2027년도 (재)인산장학문화재단 신규 장학생 선발 안내(~12.17(목) 09:00까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142703&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-08",
-   "due": "2026-12-17",
-   "dueText": "~12.17 마감 추정"
   },
   {
    "id": "b3df8b169c6a",
@@ -183,45 +306,6 @@
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142662&article.offset=0&articleLimit=10",
    "writer": "장학",
    "posted": "2026-12-07"
-  },
-  {
-   "id": "020ba7f7038b",
-   "title": "2026년 하반기 서울사회복지공동모금회 바로바로론 사랑나눔장학생 모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142643&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-04"
-  },
-  {
-   "id": "c0facd39398c",
-   "title": "[재공지] (마감) [발전협력팀]2026학년도 수원지역동문회 장학생 선발 안내(~12/3)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142460&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-03",
-   "due": "2026-12-03",
-   "dueText": "~12/3 마감 추정"
-  },
-  {
-   "id": "a7cbaa7880f2",
-   "title": "(연장) 2027년도 세아해암학술장학재단 제35기 장학생 선발 안내(~12.07(월) 09:00까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142223&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-03",
-   "due": "2026-12-07",
-   "dueText": "~12.07 마감 추정"
-  },
-  {
-   "id": "36c96f33de93",
-   "title": "2026년 DB김준기문화재단 제 17회 DB보험금융공모전(IFC) 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142603&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-03"
-  },
-  {
-   "id": "a190234b3e3f",
-   "title": "2027학년도 재일한국인본국투자협회 재일동포장학생 모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142592&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-03"
   }
  ]
 }
