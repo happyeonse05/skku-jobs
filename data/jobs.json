@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:21:34+09:00",
+ "updated": "2026-12-15T01:41:54+09:00",
  "items": [
   {
    "id": "5650348541ac",
@@ -78,6 +78,20 @@
    "dueText": "~12/18 마감 추정"
   },
   {
+   "id": "37b0fd61c1dd",
+   "title": "[입학처] 2027학년도 수시모집 단기근로(아르바이트) 모집(모집마감)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142664&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "755c15f98a4b",
+   "title": "[연구 참여자 모집] 소셜미디어 콘텐츠 이용에 관한 실험 연구 참여자 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142865&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-14"
+  },
+  {
    "id": "800c2c8d8d3c",
    "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142082&article.offset=0&articleLimit=10",
@@ -140,20 +154,6 @@
    "id": "4326f61fa7b6",
    "title": "[AI부트캠프] 메타넷그룹 채용연계형 교육 프로그램 교육생 모집(~26.12.21. 제출 마감)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142792&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-11"
-  },
-  {
-   "id": "3e75345e6bb9",
-   "title": "성균관대학교 피지컬AI사업단 행정직원 채용공고 마감",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142615&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-11"
-  },
-  {
-   "id": "5d09fc140d44",
-   "title": "대학원혁신센터 촉탁직원(연구원) 채용 공고",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142789&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
    "posted": "2026-12-11"
   },
@@ -234,6 +234,13 @@
    "dueText": "~12/18 마감 추정"
   },
   {
+   "id": "011b0bcbda3a",
+   "title": "2026학년도 2학기 4차 연구우수장학생 선발 결과 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142866&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-14"
+  },
+  {
    "id": "4410dfb24e6a",
    "title": "2027년도 (재)인산장학문화재단 신규 장학생 선발 안내(~12.17(목) 09:00까지)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142703&article.offset=0&articleLimit=10",
@@ -297,13 +304,6 @@
    "id": "e217314974ec",
    "title": "2027학년도 인슐레이션 코리아 드림재단 장학생 선발공고(Korean student & Foreign student)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142674&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-07"
-  },
-  {
-   "id": "319abaa739f0",
-   "title": "2027년 제18기 OK배정장학생 선발 안내(학부, 대학원생)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142662&article.offset=0&articleLimit=10",
    "writer": "장학",
    "posted": "2026-12-07"
   }
