@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-16T22:03:10+09:00",
+ "updated": "2026-12-17T10:42:31+09:00",
  "items": [
+  {
+   "id": "f1c9abea7cdb",
+   "title": "2027학년도 2학기 해외파견 교환학생 선발 안내(~01/07)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142932&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-17",
+   "due": "2027-01-07",
+   "dueText": "~01/07 마감 추정"
+  },
   {
    "id": "f63ebc4387f0",
    "title": "[서울앵커사업단] 산학공동 기술혁신자문 사업공고",
@@ -21,13 +30,6 @@
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142878&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
    "posted": "2026-12-15"
-  },
-  {
-   "id": "5650348541ac",
-   "title": "[AICOSS] A·I·B 컨소시엄 2026 동계 자격증 취득 비교과 프로그램 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142853&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-14"
   },
   {
    "id": "398a1ba9db56",
@@ -92,6 +94,38 @@
    "dueText": "~12/18 마감 추정"
   },
   {
+   "id": "5eff422d9678",
+   "title": "[공학교육혁신센터]「바이브코딩으로 완성하는 나만의 웹 서비스 교육」참여 학생 모집(~12.29.(화)까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142940&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-17",
+   "due": "2026-12-29",
+   "dueText": "~12.29 마감 추정"
+  },
+  {
+   "id": "8f5e1e21af30",
+   "title": "성균관대학교 약학/의과대학행정실 임시직원 채용 공고",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142937&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-17"
+  },
+  {
+   "id": "800c2c8d8d3c",
+   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142082&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-17",
+   "due": "2026-12-23",
+   "dueText": "~12.23 마감 추정"
+  },
+  {
+   "id": "939cc1823f1d",
+   "title": "카운슬링센터 촉탁직원 채용 공고",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142934&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-17"
+  },
+  {
    "id": "53f412f63c48",
    "title": "[마감] [[2027학년도 편입학 단기근로(아르바이트) 모집]] (~12/16 (수)까지)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142715&article.offset=0&articleLimit=10",
@@ -106,15 +140,6 @@
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142828&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
    "posted": "2026-12-16"
-  },
-  {
-   "id": "800c2c8d8d3c",
-   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142082&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-15",
-   "due": "2026-12-23",
-   "dueText": "~12.23 마감 추정"
   },
   {
    "id": "1aad5a1c7dbf",
@@ -145,31 +170,13 @@
    "posted": "2026-12-14"
   },
   {
-   "id": "8a12c56a07b7",
-   "title": "[제6회 양자정보과학 겨울학교] 수강생 모집 안내(~12/14)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142684&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-14",
-   "due": "2026-12-14",
-   "dueText": "~12/14 마감 추정"
-  },
-  {
-   "id": "a22418bd672b",
-   "title": "2027 충청 유니버시아드대회 대학생 루미 자원봉사자 모집 안내(~12.31.)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142806&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-11",
-   "due": "2026-12-31",
-   "dueText": "~12.31 마감 추정"
-  },
-  {
-   "id": "862e06859d38",
-   "title": "총괄지원팀 근로장학생 모집 (~12/13(일))",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142699&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-11",
-   "due": "2026-12-13",
-   "dueText": "~12/13 마감 추정"
+   "id": "669ed393cb03",
+   "title": "2027학년도 2학기 해외파견 교환학생 선발 안내(~01/07)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142932&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-17",
+   "due": "2027-01-07",
+   "dueText": "~01/07 마감 추정"
   },
   {
    "id": "69acdb33d78a",
@@ -191,13 +198,6 @@
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142878&article.offset=0&articleLimit=10",
    "writer": "장학",
    "posted": "2026-12-15"
-  },
-  {
-   "id": "453692b2c809",
-   "title": "[AICOSS] A·I·B 컨소시엄 2026 동계 자격증 취득 비교과 프로그램 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142853&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-14"
   },
   {
    "id": "7224931cf0b8",
