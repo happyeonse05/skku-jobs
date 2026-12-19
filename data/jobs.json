@@ -1,12 +1,14 @@
 {
- "updated": "2026-12-18T16:36:58+09:00",
+ "updated": "2026-12-19T09:06:25+09:00",
  "items": [
   {
    "id": "44335a07fa6e",
-   "title": "[입학처] 2027학년도 편입학 필답시험 내부통제 단기근로 모집",
+   "title": "[입학처] 2027학년도 편입학 필답시험 내부통제 단기근로 모집 (~12/21(월) 14:00)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142951&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
-   "posted": "2026-12-17"
+   "posted": "2026-12-18",
+   "due": "2026-12-21",
+   "dueText": "~12/21 마감 추정"
   },
   {
    "id": "b82c789b3f1b",
@@ -99,15 +101,6 @@
    "posted": "2026-12-14"
   },
   {
-   "id": "b2f7e29549bc",
-   "title": "자연과학캠퍼스 통학 셔틀버스 시범운행 안내 (10/19~12/18)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=140492&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-11-09",
-   "due": "2026-12-18",
-   "dueText": "~12/18 마감 추정"
-  },
-  {
    "id": "3fb73d04e38c",
    "title": "[채용공고] 성균관대학교 배터리학과 예산·학사 담당 직원 모집 (기간제 계약직)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142971&article.offset=0&articleLimit=10",
@@ -187,10 +180,12 @@
   },
   {
    "id": "5893a226098d",
-   "title": "[입학처] 2027학년도 편입학 필답시험 내부통제 단기근로 모집",
+   "title": "[입학처] 2027학년도 편입학 필답시험 내부통제 단기근로 모집 (~12/21(월) 14:00)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142951&article.offset=0&articleLimit=10",
    "writer": "장학",
-   "posted": "2026-12-17"
+   "posted": "2026-12-18",
+   "due": "2026-12-21",
+   "dueText": "~12/21 마감 추정"
   },
   {
    "id": "739866e6da31",
@@ -281,15 +276,6 @@
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142705&article.offset=0&articleLimit=10",
    "writer": "장학",
    "posted": "2026-12-14"
-  },
-  {
-   "id": "5a2fd13ca06a",
-   "title": "자연과학캠퍼스 통학 셔틀버스 시범운행 안내 (10/19~12/18)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=140492&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-11-09",
-   "due": "2026-12-18",
-   "dueText": "~12/18 마감 추정"
   },
   {
    "id": "240f95027306",
