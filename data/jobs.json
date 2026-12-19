@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:17:57+09:00",
+ "updated": "2026-12-20T08:43:53+09:00",
  "items": [
   {
    "id": "44335a07fa6e",
@@ -76,6 +76,13 @@
    "posted": "2026-12-15",
    "due": "2026-12-23",
    "dueText": "~12/23 마감 추정"
+  },
+  {
+   "id": "f7ad5bf8334a",
+   "title": "[인사캠] 2027년 1월 체력증진센터(경영관, 600주년기념관) 회원모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142828&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-19"
   },
   {
    "id": "39713fec6d50",
@@ -165,16 +172,16 @@
    "dueText": "~12/31 마감 추정"
   },
   {
-   "id": "f7ad5bf8334a",
-   "title": "[인사캠] 2027년 1월 체력증진센터(경영관, 600주년기념관) 회원모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142828&article.offset=0&articleLimit=10",
+   "id": "ae395fce1138",
+   "title": "병역판정검사 일자 및 장소 본인선택",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142941&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
    "posted": "2026-12-17"
   },
   {
-   "id": "ae395fce1138",
-   "title": "병역판정검사 일자 및 장소 본인선택",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142941&article.offset=0&articleLimit=10",
+   "id": "8f5e1e21af30",
+   "title": "성균관대학교 약학/의과대학행정실 임시직원 채용 공고",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142937&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
    "posted": "2026-12-17"
   },
@@ -253,6 +260,13 @@
    "posted": "2026-12-15",
    "due": "2026-12-23",
    "dueText": "~12/23 마감 추정"
+  },
+  {
+   "id": "3980704a4a4b",
+   "title": "[인사캠] 2027년 1월 체력증진센터(경영관, 600주년기념관) 회원모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142828&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-19"
   },
   {
    "id": "0e7c761bcb67",
