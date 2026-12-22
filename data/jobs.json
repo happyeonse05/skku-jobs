@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-22T11:33:13+09:00",
+ "updated": "2026-12-22T17:19:24+09:00",
  "items": [
+  {
+   "id": "b8f616aeadb8",
+   "title": "[AI 부트캠프사업단] 딥엑스(DEEPX) 경진대회 NPU Physical AI Challenge 2027 설명회 개최 및 참석 신청 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143054&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-22"
+  },
+  {
+   "id": "7fa1491443d2",
+   "title": "[입학처] 2027학년도 편입학 필답 시험 교통 통제 단기근로(아르바이트) 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143056&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-22"
+  },
+  {
+   "id": "eb4af38dd7a7",
+   "title": "체력증진센터 임시직원 채용",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143055&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-22"
+  },
+  {
+   "id": "8964ba798c31",
+   "title": "성균관대학교 인공지능대학원지원사업 행정인력 모집(~12/30(수))",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143053&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-22",
+   "due": "2026-12-30",
+   "dueText": "~12/30 마감 추정"
+  },
+  {
+   "id": "d0dd7a9d188d",
+   "title": "2027. 청년 네트워크 기획단 '청량' 모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143052&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-22"
+  },
+  {
+   "id": "5d6ed7d21ced",
+   "title": "[바이오융합연계전공] 복수전공 학생 모집 (2026.12.21.(월) ~ 12.29.(화))",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143051&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-21",
+   "due": "2026-12-29",
+   "dueText": "~ 12.29 마감 추정"
+  },
   {
    "id": "e1438400bcbd",
    "title": "[스포츠재활 연구실] 만성 발목 불안정성 대상 감각-인지 기반 발목 재활운동 연구 참여자 모집",
@@ -32,52 +78,6 @@
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143029&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
    "posted": "2026-12-22"
-  },
-  {
-   "id": "cc26b2a85f0a",
-   "title": "[인사캠] 2027년 1월 체력증진센터(경영관, 600주년기념관) 회원모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143027&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-22"
-  },
-  {
-   "id": "71d970b009b2",
-   "title": "2026학년도 2학기 성대신문사 수습기자 모집 ~ 12/26(토)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143024&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-21",
-   "due": "2026-12-26",
-   "dueText": "~ 12/26 마감 추정"
-  },
-  {
-   "id": "8b12271c6049",
-   "title": "삼성서울병원, 임상역학연구센터 인턴 모집",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142996&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-21"
-  },
-  {
-   "id": "44335a07fa6e",
-   "title": "[입학처] 2027학년도 편입학 필답시험 내부통제 단기근로 모집 (~12/21(월) 14:00)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142951&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-18",
-   "due": "2026-12-21",
-   "dueText": "~12/21 마감 추정"
-  },
-  {
-   "id": "3fb73d04e38c",
-   "title": "[채용공고] 성균관대학교 배터리학과 예산·학사 담당 직원 모집 (기간제 계약직)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142971&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-18"
-  },
-  {
-   "id": "49a8e3c2e408",
-   "title": "[국제처] 2027 미국 Washington University in St. Louis (WashU) 하계 학부생 연구 인턴십(MISRIP) 참가자 모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=142969&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-18"
   },
   {
    "id": "e26e2d52f889",
