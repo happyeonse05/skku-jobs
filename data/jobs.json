@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-24T10:10:30+09:00",
+ "updated": "2026-12-24T17:07:23+09:00",
  "items": [
+  {
+   "id": "e0e62a3f1645",
+   "title": "[대학혁신과공유센터] 2026학년도 2학기 수기치인 시민의식 연탄봉사 프로그램 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143029&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-24"
+  },
+  {
+   "id": "a1c533046752",
+   "title": "[모집] 최근 발목 접질린 환자를 위한 재활 운동 프로그램 참여자를 모집합니다.",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143105&article.offset=0&articleLimit=10",
+   "writer": "채용·모집",
+   "posted": "2026-12-24"
+  },
   {
    "id": "4fd22f5cddcc",
    "title": "성균관대학교 소프트웨어융합대학 자체계약직원 채용(~12월31일 15:00)",
@@ -21,13 +35,6 @@
    "id": "815a29d88d11",
    "title": "[채용/모집] 성균관대학교 정보및지능시스템 연구실 연구비 관리 행정직원 채용 공고",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143077&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-23"
-  },
-  {
-   "id": "e0e62a3f1645",
-   "title": "[대학혁신과공유센터] 2026학년도 2학기 수기치인 시민의식 연탄봉사 프로그램 모집",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143029&article.offset=0&articleLimit=10",
    "writer": "채용·모집",
    "posted": "2026-12-23"
   },
@@ -71,11 +78,25 @@
    "posted": "2026-12-23"
   },
   {
-   "id": "cc26b2a85f0a",
-   "title": "[인사캠] 2027년 1월 체력증진센터(경영관, 600주년기념관) 회원모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice05.do?mode=view&articleNo=143027&article.offset=0&articleLimit=10",
-   "writer": "채용·모집",
-   "posted": "2026-12-23"
+   "id": "e217314974ec",
+   "title": "2027학년도 인슐레이션 코리아 드림재단 장학생 선발공고(Korean student & Foreign student)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142674&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-24"
+  },
+  {
+   "id": "19856a4cb98a",
+   "title": "2027년 이한열장학생 선발안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=143104&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-24"
+  },
+  {
+   "id": "0a51d89000c2",
+   "title": "2027년 우양재단 마루,나래,다솜 장학생 선발안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=143103&article.offset=0&articleLimit=10",
+   "writer": "장학",
+   "posted": "2026-12-24"
   },
   {
    "id": "66a6e2437847",
@@ -125,27 +146,6 @@
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142999&article.offset=0&articleLimit=10",
    "writer": "장학",
    "posted": "2026-12-21"
-  },
-  {
-   "id": "240f95027306",
-   "title": "2027년도 (재)혜안재단 제2기 장학생 선발 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142970&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-18"
-  },
-  {
-   "id": "93733ad6a14a",
-   "title": "(학부-신입생) 2027년도 MBK장학재단 MBK장학생 선발 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142950&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-17"
-  },
-  {
-   "id": "a2c51c557741",
-   "title": "2027년 브루나이 정부초청(BDGS) 장학생 선발 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142946&article.offset=0&articleLimit=10",
-   "writer": "장학",
-   "posted": "2026-12-17"
   }
  ]
 }
