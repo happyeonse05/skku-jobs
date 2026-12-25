@@ -15,6 +15,8 @@ TODAY = datetime.datetime.now(KST).date()
 TIME_RE = re.compile(r"(\d{1,2}):(\d{2})\s*[~∼]\s*\d{1,2}:\d{2}")
 VENUE_RE = re.compile(r"^(공통|신관|지관|인관|의관|예관|Take-?out.*)$", re.I)
 
+HEADING_RE = re.compile(r"^[\[(<]?\s*(조식|중식|석식|아침|점심|저녁)\s*[\])>]?$")   # 다음 끼니 제목이 앞 끼니에 섞이는 것 방지
+
 def meal_of(hour):
     if hour < 10: return "breakfast"
     if hour < 15: return "lunch"
@@ -27,6 +29,7 @@ def clean_items(raw):
         if not p: continue
         if re.fullmatch(r"\*?[\d,]+원?\*?", p): continue   # *6,000* 가격 표기
         if VENUE_RE.match(p): continue                      # 장소 이름
+        if HEADING_RE.match(p): continue                    # 끼니 제목
         p = re.sub(r"\*[\d,]+\*", "", p).strip("*· ").strip()
         if p and len(p) <= 40: out.append(p)
     return out
